@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Cairn Terms of Use</title>
+<meta name="description" content="The terms for using Cairn and Cairn Premium.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<style>
+/* Layout: one narrow column of granite bands; the stone stack from the Cairn app is the only ornament. */
+:root {
+  --bg: #ECE9E2;
+  --surface: #F7F5F0;
+  --surface2: #E0DCD2;
+  --ink: #1B1C1A;
+  --ink2: #55574F;
+  --line: #CEC9BE;
+  --blaze: #EC6A3C;
+  --blaze-ink: #A83C14;
+  --on-blaze: #1B1C1A;
+  --st1: #C9C3B7;
+  --st2: #A39D91;
+  --st3: #7D786E;
+  --on-ink: #F7F5F0;
+  --mark: #F6D9C9;
+  --font-display: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121311; --surface: #1B1C19; --surface2: #272824; --ink: #EDEAE3; --ink2: #A6A397;
+    --line: #34352F; --blaze: #FF7A4A; --blaze-ink: #FF8E62; --on-blaze: #121311;
+    --st1: #3E3F3A; --st2: #5E5E56; --st3: #7E7D73; --on-ink: #121311; --mark: #4A2A1C;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121311; --surface: #1B1C19; --surface2: #272824; --ink: #EDEAE3; --ink2: #A6A397;
+  --line: #34352F; --blaze: #FF7A4A; --blaze-ink: #FF8E62; --on-blaze: #121311;
+  --st1: #3E3F3A; --st2: #5E5E56; --st3: #7E7D73; --on-ink: #121311; --mark: #4A2A1C;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.55;
+}
+img, svg { max-width: 100%; }
+a { color: var(--blaze-ink); text-underline-offset: 3px; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 3px solid var(--blaze); outline-offset: 3px; border-radius: 4px; }
+
+.wrap {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+.mono { font-family: var(--font-mono); }
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink2);
+  margin: 0;
+}
+
+/* Header */
+.site-header { border-bottom: 1px solid var(--line); }
+.site-header .wrap {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px 24px; padding-block: 14px;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px;
+  color: var(--ink); text-decoration: none; font-weight: 800; font-stretch: 80%;
+  font-size: 20px; letter-spacing: 0.01em;
+}
+.brand svg { flex: none; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.site-nav a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  color: var(--ink2); text-decoration: none; font-size: 15px; font-weight: 600;
+}
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--ink); }
+
+/* Hero */
+.hero .wrap {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px 48px;
+  align-items: end; padding-block: 64px 56px;
+}
+.hero h1 {
+  margin: 10px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(56px, 12vw, 120px);
+  line-height: 0.88;
+  font-weight: 800;
+  font-stretch: 72%;
+  letter-spacing: -0.01em;
+}
+.hero h1 span { display: block; color: var(--ink2); font-size: 0.42em; line-height: 1.1; font-weight: 700; font-stretch: 80%; margin-top: 8px; }
+.lede { margin: 24px 0 0; max-width: 34ch; font-size: clamp(19px, 2.4vw, 22px); line-height: 1.4; text-wrap: pretty; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 12px; min-height: 56px;
+  padding: 0 24px; border-radius: 28px; font-size: 16px; font-weight: 700; text-decoration: none;
+}
+.btn-store { background: var(--ink); color: var(--on-ink); cursor: default; }
+.btn-store small { display: block; font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.75; }
+.btn-store span { line-height: 1.15; }
+.btn-ghost { border: 1.5px solid var(--line); color: var(--ink); }
+.btn-ghost:hover { border-color: var(--ink); color: var(--ink); }
+
+.stack { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.stones { display: flex; flex-direction: column-reverse; align-items: center; gap: 5px; }
+.stone { display: block; }
+.s1 { width: 168px; height: 40px; background: var(--st3); border-radius: 50% 46% 52% 48% / 58% 55% 45% 42%; }
+.s2 { width: 146px; height: 36px; background: var(--st2); border-radius: 46% 54% 48% 52% / 52% 60% 40% 48%; }
+.s3 { width: 124px; height: 33px; background: var(--st1); border-radius: 52% 48% 55% 45% / 56% 50% 50% 44%; }
+.s4 { width: 102px; height: 30px; border: 2.5px dashed var(--blaze); border-radius: 50% 46% 52% 48% / 58% 55% 45% 42%; }
+.s5 { width: 80px; height: 27px; border: 1.5px solid var(--line); border-radius: 46% 54% 48% 52% / 52% 60% 40% 48%; }
+.s6 { width: 60px; height: 24px; border: 1.5px solid var(--line); border-radius: 52% 48% 55% 45% / 56% 50% 50% 44%; }
+.stack figcaption { font-family: var(--font-mono); font-size: 12px; color: var(--ink2); }
+
+/* Sections */
+.band { border-top: 1px solid var(--line); }
+.band > .wrap { padding-block: 56px; }
+.band h2 {
+  margin: 8px 0 0; font-family: var(--font-display); font-size: clamp(30px, 5vw, 44px);
+  line-height: 1; font-weight: 800; font-stretch: 75%; text-wrap: balance;
+}
+.band .intro { margin: 14px 0 0; max-width: 60ch; color: var(--ink2); }
+
+.features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; margin: 32px 0 0; padding: 0; list-style: none; }
+.features li { padding-block: 20px; border-top: 1px solid var(--line); }
+.features h3 { margin: 0; font-size: 19px; font-weight: 700; }
+.features p { margin: 6px 0 0; color: var(--ink2); }
+
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 32px; }
+.plan { background: var(--surface); border-radius: 20px; padding: 24px; }
+.plan h3 { margin: 0; font-size: 22px; font-weight: 800; font-stretch: 80%; }
+.plan .price { margin: 4px 0 0; font-family: var(--font-mono); font-size: 14px; color: var(--ink2); font-variant-numeric: tabular-nums; }
+.plan ul { margin: 16px 0 0; padding-left: 20px; }
+.plan li { margin-top: 6px; }
+.plan-premium { outline: 2px solid var(--blaze); outline-offset: -2px; }
+.fine { margin: 20px 0 0; font-size: 14px; color: var(--ink2); max-width: 70ch; }
+
+.policies { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 32px 0 0; padding: 0; list-style: none; }
+.policies a {
+  display: flex; flex-direction: column; gap: 6px; height: 100%; min-height: 44px;
+  padding: 20px; border-radius: 16px; background: var(--surface); color: var(--ink); text-decoration: none;
+}
+.policies a:hover { background: var(--surface2); color: var(--ink); }
+.policies strong { font-size: 18px; line-height: 1.25; }
+.policies span { color: var(--ink2); font-size: 15px; }
+.policies .wa { background: var(--ink); color: var(--on-ink); }
+.policies .wa span { color: var(--on-ink); opacity: 0.8; }
+.policies .wa:hover { background: var(--ink); color: var(--on-ink); box-shadow: 0 0 0 3px var(--blaze); }
+.policies em { font-style: normal; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blaze); }
+
+.contact { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-top: 16px; }
+.contact a { font-size: clamp(22px, 4vw, 30px); font-weight: 700; word-break: break-all; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--line); background: var(--surface); }
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-block: 28px; font-size: 14px; color: var(--ink2); }
+.site-footer p { margin: 0; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.site-footer a { color: var(--ink2); display: inline-flex; align-items: center; min-height: 32px; }
+.site-footer a:hover { color: var(--ink); }
+
+/* Legal pages */
+.legal .wrap { max-width: 760px; padding-block: 48px 64px; }
+.legal h1 { font-family: var(--font-display); font-size: clamp(36px, 7vw, 56px); line-height: 0.95; font-weight: 800; font-stretch: 75%; margin: 10px 0 24px; text-wrap: balance; }
+.legal h2 { font-size: 24px; font-weight: 800; font-stretch: 85%; margin: 44px 0 10px; padding-top: 20px; border-top: 1px solid var(--line); }
+.legal h3 { font-size: 19px; font-weight: 700; margin: 32px 0 8px; }
+.legal p, .legal li { max-width: 68ch; }
+.legal li { margin-top: 6px; }
+.legal mark.todo { background: var(--mark); color: var(--ink); padding: 0 4px; border-radius: 4px; font-family: var(--font-mono); font-size: 0.9em; }
+.table-scroll { overflow-x: auto; margin: 20px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.legal table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 15px; line-height: 1.45; }
+.legal th, .legal td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.legal tr:last-child td { border-bottom: 0; }
+.legal th { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink2); font-weight: 600; background: var(--surface2); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; }
+
+@media (max-width: 760px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); padding-block: 40px 44px; }
+  .stack { order: -1; align-items: flex-start; }
+  .stones { align-items: flex-start; transform: scale(0.7); transform-origin: left bottom; margin-top: -40px; }
+  .features, .plans, .policies { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .s4 { animation: settle 2.4s ease-in-out infinite alternate; }
+  @keyframes settle { from { opacity: 0.55; } to { opacity: 1; } }
+}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap"><a class="brand" href="/"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="18.5" rx="9" ry="3.4" fill="var(--st3)"></ellipse><ellipse cx="12" cy="12.6" rx="6.4" ry="2.8" fill="var(--st2)"></ellipse><ellipse cx="12" cy="7.4" rx="4" ry="2.3" fill="var(--blaze)"></ellipse></svg><span>Cairn</span></a><nav class="site-nav" aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/" aria-current="page">Terms</a><a href="/health-data/">Health data</a></nav></div></header>
+<main class="legal"><div class="wrap">
+<a class="back" href="/">&larr; Cairn home</a>
+<p class="eyebrow">Cairn &middot; Oddgrain LLC</p>
+<h1>Cairn Terms of Use</h1>
+<h2>1. Agreement</h2>
+<p>These Terms of Use are an agreement between you and <strong>Oddgrain LLC</strong> (“we”, “us”) for the Cairn: Strength Coach iOS app and its coach service (“Cairn”). By downloading or using Cairn, you agree to these terms and to the <a href="/privacy/">Privacy Policy</a>. If you don’t agree, don’t use Cairn.</p>
+<p><strong>Effective date:</strong> <mark class="todo">[DATE]</mark></p>
+<h2>2. Who can use Cairn</h2>
+<p>You must be at least <strong>16</strong> and able to enter this agreement. You sign in with Apple, and you’re responsible for activity on your device and account.</p>
+<h2>3. Your license</h2>
+<p>We grant you a personal, non-transferable, non-exclusive license to use Cairn on Apple devices you own or control, as the App Store Usage Rules allow. You may not copy, modify, reverse engineer, resell or redistribute Cairn, or use it to build a competing service.</p>
+<h2>4. Cairn Premium</h2>
+<p>Cairn’s workout plan, logging and automatic progression are free, along with a small monthly allowance of coach messages. Cairn Premium is an optional auto-renewing subscription that adds the full AI coach, Health insights and weekly training reviews.</p>
+<ul>
+<li><strong>Price and period:</strong> <strong>$9.99</strong> per <strong>month or $99.99 per year (US prices)</strong>, shown in the app before you buy, in your local currency.</li>
+<li><strong>Billing:</strong> Apple charges your Apple ID at confirmation of purchase. We never see your payment details.</li>
+<li><strong>Renewal:</strong> the subscription renews automatically for the same period and price unless you turn off auto-renew at least 24 hours before the current period ends. Apple charges the renewal within 24 hours before the period ends.</li>
+<li><strong>Free trial:</strong> if we offer one, the app shows its length before you subscribe, and you won’t be charged if you cancel at least 24 hours before it ends. Any unused part of a trial ends when you buy a subscription.</li>
+<li><strong>Cancel or manage:</strong> in your Apple ID’s Subscriptions settings. Cancelling stops future renewals; you keep Premium until the end of the paid period.</li>
+<li><strong>Refunds:</strong> Apple handles refund requests under its own policies. We can’t issue refunds directly.</li>
+<li><strong>Price changes:</strong> Apple will notify you, and ask for your consent where required, before a higher price applies.</li>
+<li><strong>Coach usage limits:</strong> to keep the service fair and affordable, the free plan and Premium each include a monthly limit on coach messages, shown in the app. We’ll tell you in the app when you’re near the limit.</li>
+<li><strong>Changes to features:</strong> we may add, change or remove Premium features. If we remove a core Premium feature, we’ll tell you in advance.</li>
+</ul>
+<h2>5. Health and safety</h2>
+<p><strong>Cairn is a training tool, not medical advice.</strong> Strength training and high-intensity exercise carry a risk of injury. Check with a doctor before starting a new program, especially if you have a health condition, an injury or are pregnant. Stop and get help if you feel pain, dizziness or shortness of breath.</p>
+<p>You decide what you lift. Cairn’s suggested weights come from rules applied to what you log, and they can’t account for your form, fatigue, equipment or surroundings. Use proper technique, a spotter where needed, and your own judgment. You use Cairn at your own risk.</p>
+<h2>6. The AI coach</h2>
+<p>The coach is powered by an AI model from a third-party provider, Anthropic. AI replies can be inaccurate, incomplete or unsuitable for you, so don’t rely on them as professional, medical or nutritional advice. The coach can suggest plan changes, but nothing changes until you approve it, and you’re responsible for the changes you accept.</p>
+<p>Don’t send the coach anything you don’t want processed by us and our AI provider, as the <a href="/privacy/">Privacy Policy</a> describes. You agree not to use the coach to create harmful or illegal content or to try to get around its safeguards.</p>
+<h2>7. Acceptable use</h2>
+<p>Don’t misuse Cairn. That means you won’t:</p>
+<ul>
+<li>Break the law or anyone’s rights while using it</li>
+<li>Try to get into our servers, other users’ data, or the AI provider’s systems without permission</li>
+<li>Overload, scrape or automate the coach, or resell access to it</li>
+<li>Interfere with Cairn’s security, usage limits or subscription checks</li>
+</ul>
+<p>We may limit or suspend access if you do.</p>
+<h2>8. Your content and our property</h2>
+<p>Your workout logs, notes and coach messages are yours. You give us permission to process them only to run Cairn for you, as the Privacy Policy describes.</p>
+<p>Cairn itself, including its software, design, exercise library, progression rules, name and logo, belongs to <strong>Oddgrain LLC</strong> and its licensors. If you send us feedback, we may use it without owing you anything.</p>
+<h2>9. Apple terms</h2>
+<p>These clauses are required by Apple for a custom license agreement:</p>
+<ul>
+<li><strong>Acknowledgement:</strong> these terms are between you and <strong>Oddgrain LLC</strong>, not Apple. We, not Apple, are solely responsible for Cairn and its content.</li>
+<li><strong>Support:</strong> we’re solely responsible for maintenance and support. Apple has no obligation to provide any. Contact us at <strong>support@oddgrainllc.com</strong>.</li>
+<li><strong>Warranty:</strong> if Cairn fails to meet any warranty that applies, you may notify Apple, and Apple will refund the purchase price, if any. To the extent the law allows, Apple has no other warranty obligation for Cairn.</li>
+<li><strong>Product claims:</strong> we, not Apple, are responsible for any claims about Cairn, including product liability, failure to meet legal or regulatory requirements, and consumer protection, privacy or similar laws, including those about HealthKit.</li>
+<li><strong>Intellectual property:</strong> if someone claims Cairn infringes their intellectual property, we, not Apple, are responsible for handling the claim.</li>
+<li><strong>Legal compliance:</strong> you confirm you aren’t in a country subject to a U.S. government embargo or designated as supporting terrorism, and aren’t on any U.S. government list of prohibited or restricted parties.</li>
+<li><strong>Third-party terms:</strong> you must follow any third-party terms that apply when you use Cairn, such as your wireless carrier’s.</li>
+<li><strong>Third-party beneficiary:</strong> Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you.</li>
+</ul>
+<h2>10. Disclaimers and limits</h2>
+<p>Cairn is provided “as is” and “as available”. To the extent the law allows, we disclaim all implied warranties, including fitness for a particular purpose, and we don’t promise it will be error-free or always available.</p>
+<p>To the extent the law allows, we aren’t liable for indirect, incidental or consequential damages, or for injury arising from exercise you choose to do. Our total liability is limited to the greater of what you paid for Cairn Premium in the 12 months before the claim, or <strong>$50</strong>. Some places don’t allow these limits, so they may not apply to you.</p>
+<h2>11. Ending these terms</h2>
+<p>You can stop using Cairn and delete your account at any time. We may suspend or end your access if you break these terms. Sections 5, 6, 8, 10 and 12 survive.</p>
+<h2>12. Governing law and disputes</h2>
+<p>These terms are governed by the laws of <strong>Washington</strong> and applicable U.S. law. Disputes go to the state or federal courts in <strong>King County, Washington</strong>, unless the law where you live gives you the right to bring them locally.</p>
+<h2>13. Changes</h2>
+<p>We may update these terms. For a material change, we’ll tell you in the app before it takes effect. If you keep using Cairn after that, the new terms apply.</p>
+<h2>14. Contact</h2>
+<p><strong>Oddgrain LLC</strong>, <strong>125 East Lynn Street, 104, Seattle, WA 98102</strong>, <strong>support@oddgrainllc.com</strong></p>
+</div></main>
+<footer class="site-footer"><div class="wrap"><p>&copy; 2026 Oddgrain LLC &middot; Seattle, Washington</p><nav aria-label="Footer"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="/health-data/">Consumer Health Data Privacy Policy</a><a href="mailto:support@oddgrainllc.com">support@oddgrainllc.com</a></nav></div></footer>
+</body>
+</html>
