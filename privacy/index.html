@@ -218,7 +218,7 @@ a:hover { color: var(--ink); }
 <h1>Cairn Privacy Policy</h1>
 <h2>1. Who we are</h2>
 <p>Cairn: Strength Coach (“Cairn”, “we”, “us”) is an iOS app published by <strong>Oddgrain LLC</strong>, <strong>Seattle, Washington</strong>. This policy explains what Cairn collects, why, who it is shared with, and the choices you have. It covers the Cairn iOS app and the Cairn coach service that the app talks to.</p>
-<p><strong>Effective date:</strong> November 28, 2026</p>
+<p><strong>Effective date:</strong> November 29, 2026</p>
 <p><strong>Contact:</strong> support@oddgrainllc.com</p>
 <h2>2. Information we collect</h2>
 <p>Most of your training data stays on your iPhone. Cairn’s servers see your data only when you use the coach, and then only what each request needs.</p>
@@ -241,13 +241,13 @@ a:hover { color: var(--ink); }
 <tr class="odd">
 <td>Account</td>
 <td>Sign in with Apple user ID; name and email if you choose to share them (Apple may give us a private relay address)</td>
-<td>On your device; the user ID also on our servers for usage limits. Our servers don’t store your name or email.</td>
+<td>On your device. Our servers keep your user ID, subscription details, tester status, and sign-up and last-seen times. Our servers don’t store your name or email.</td>
 <td>When you sign in</td>
 </tr>
 <tr class="even">
 <td>Training data</td>
 <td>Your program, exercises, sets, reps, weights, progression history, units and settings</td>
-<td>On your device only; not synced through iCloud</td>
+<td>On your device, and in your own private iCloud storage if iCloud is on for Cairn. We can’t read your iCloud data.</td>
 <td>As you use the app</td>
 </tr>
 <tr class="odd">
@@ -258,14 +258,14 @@ a:hover { color: var(--ink); }
 </tr>
 <tr class="even">
 <td>Coach conversations (Premium)</td>
-<td>Your messages, the coach’s replies, and a training snapshot sent with each message</td>
-<td>On your device; passed through our servers to Anthropic to generate replies</td>
+<td>Your messages, progress photos you send for a check-in, the coach’s replies, and a training snapshot sent with each message</td>
+<td>On your device and in your private iCloud storage; passed through our servers to Anthropic, which deletes them within 30 days by default</td>
 <td>Only when you use the coach</td>
 </tr>
 <tr class="odd">
 <td>Subscription status</td>
 <td>Whether you have Cairn Premium and when it renews</td>
-<td>Provided by Apple; we never see your payment card</td>
+<td>From Apple; our servers keep your subscription product and expiry date. We never see your payment card</td>
 <td>When you subscribe or restore</td>
 </tr>
 <tr class="even">
@@ -293,16 +293,15 @@ a:hover { color: var(--ink); }
 <li>Fix bugs and keep the service secure</li>
 </ul>
 <p>We don’t use your data for advertising, we don’t build marketing profiles, and we don’t sell it.</p>
-<p><strong>How the coach works.</strong> Cairn’s coach is powered by an AI model from Anthropic, PBC, a third-party AI provider. When you send the coach a message, the app sends your message and the training snapshot to our server, which forwards them to Anthropic’s API to generate a reply. The coach can suggest changes to your plan, but nothing changes until you approve it.</p>
+<p><strong>How the coach works.</strong> Cairn’s coach is powered by an AI model from Anthropic, PBC, a third-party AI provider. When you send the coach a message, the app sends your message, the training snapshot and any progress photo you attach to our server, which forwards them to Anthropic’s API to generate a reply. When the coach builds your free first plan, the app sends the goal, likes and limitations you type into the plan builder the same way. The coach can suggest changes to your plan, but nothing changes until you approve it.</p>
 <p>Before your first coach message, Cairn asks for your permission to send this data to Anthropic, and asks again, separately, before any Apple Health data is included. You can turn either off in Settings at any time.</p>
-<p>Anthropic processes this data under its commercial terms to provide the service to us. Under those terms it doesn’t use our customers’ data to train its models. See Anthropic’s privacy policy on its website.</p>
+<p>Anthropic processes this data under its commercial terms to provide the service to us. Under those terms it doesn’t use our customers’ data to train its models. By default it deletes coach requests within 30 days, unless it needs them longer to enforce its usage policy or the law requires it. See Anthropic’s privacy policy on its website.</p>
 <p>The coach gives general training guidance, not medical advice. AI replies can be wrong, so use your judgment and talk to a doctor about pain, injury or health conditions.</p>
 <h2>4. Apple Health data</h2>
 <p>Cairn reads from and writes to Apple Health only with your permission, which you control in the Health app or iPhone Settings.</p>
 <ul>
 <li>We use Health data only to show your activity alongside your training, to power Health insights, and, with your separate permission, to give the coach context.</li>
 <li>We never use Health data for advertising, marketing or data mining, and we never sell it or share it with data brokers or advertisers.</li>
-<li>We never store Health data in iCloud.</li>
 <li>We share Health data with a third party only to provide Cairn’s features to you, which means Anthropic for coach replies, and only with your explicit permission.</li>
 <li>If you turn off Health access, Cairn stops reading and writing Health data. Workouts already written to Health stay there until you delete them in the Health app.</li>
 </ul>
@@ -325,12 +324,12 @@ a:hover { color: var(--ink); }
 <tr class="odd">
 <td>Anthropic, PBC</td>
 <td>Generates coach replies and weekly reviews</td>
-<td>Your coach messages and the training snapshot, plus a Health summary only if you allow it</td>
+<td>Your coach messages, progress photos and the training snapshot, plus a Health summary only if you allow it</td>
 </tr>
 <tr class="even">
 <td>Amazon Web Services</td>
 <td>Hosts our server and usage database</td>
-<td>Coach requests in transit; your user ID and monthly message count</td>
+<td>Coach requests in transit; your user ID, subscription details and usage counts</td>
 </tr>
 <tr class="odd">
 <td>Apple</td>
@@ -340,14 +339,14 @@ a:hover { color: var(--ink); }
 </tbody>
 </table></div>
 <p>We may also disclose information if the law requires it, to protect someone’s safety, or as part of a sale or merger of Cairn, in which case this policy still applies to your data.</p>
-<p><strong>Where it’s stored.</strong> Training and Health data stay on your device. Our servers run in the United States.</p>
-<p><strong>How long we keep it.</strong> Data on your device stays until you delete it or delete the app. Our servers keep your user ID and usage count while your account is active and delete them within <strong>30</strong> days after you delete your account. Our servers don’t keep coach conversations after a reply is sent.</p>
+<p><strong>Where it’s stored.</strong> Health data stays on your device. Your training log, coach chats and progress photos stay on your device and, if iCloud is on for Cairn, in your private iCloud storage, which we can’t read. Our servers run in the United States.</p>
+<p><strong>How long we keep it.</strong> Data on your device stays until you delete it or delete the app. Our servers keep your account record (user ID, subscription details and usage counts) while your account is active. Our servers don’t keep coach conversations after a reply is sent.</p>
 <p><strong>Security.</strong> Data travels over encrypted connections, the AI provider’s key never ships in the app, and access to our servers is restricted. No system is perfectly secure, so we can’t guarantee absolute security.</p>
 <h2>6. Your choices and rights</h2>
 <ul>
 <li><strong>Apple Health:</strong> turn Cairn’s access on or off in the Health app or iPhone Settings.</li>
 <li><strong>Coach sharing:</strong> turn off sharing with the AI coach, or just the Health part, in Cairn’s Settings.</li>
-<li><strong>Delete your account:</strong> go to Settings, then Delete Account, in Cairn. This removes your data on our servers and revokes Cairn’s Sign in with Apple link. Deleting the app removes the data on your device.</li>
+<li><strong>Delete your account:</strong> go to Settings, then Delete Account, in Cairn. This removes your data on our servers and revokes Cairn’s Sign in with Apple link. Deleting the app removes the data on your device. To remove Cairn’s data from iCloud, delete it in your iCloud settings.</li>
 <li><strong>Subscriptions:</strong> manage or cancel in your Apple ID settings. Deleting your account doesn’t cancel an Apple subscription.</li>
 <li><strong>Access, correction or deletion requests:</strong> email us at <strong>support@oddgrainllc.com</strong>. We’ll answer within 45 days. Depending on where you live, including California, Washington and the EU or UK, you may have more rights, such as knowing what we hold, getting a copy, or appealing a decision. We won’t treat you differently for using them.</li>
 </ul>
