@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
-<title>Cairn: Strength Coach</title>
-<meta name="description" content="Cairn is an iPhone strength training log with an AI coach, from Oddgrain LLC.">
+<title>Oddgrain LLC</title>
+<meta name="description" content="Oddgrain LLC is a small software company in Seattle, Washington. It makes Cairn, an iPhone strength training app.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -208,89 +208,45 @@ a:hover { color: var(--ink); }
   .s4 { animation: settle 2.4s ease-in-out infinite alternate; }
   @keyframes settle { from { opacity: 0.55; } to { opacity: 1; } }
 }
+
+/* Oddgrain LLC home: same granite tokens, no Cairn ornament. */
+.og-mark { display: inline-flex; align-items: baseline; gap: 8px; min-height: 44px; color: var(--ink); text-decoration: none; font-weight: 800; font-stretch: 80%; font-size: 20px; }
+.og-mark small { font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: 0.1em; color: var(--ink2); }
+.og-hero .wrap { padding-block: 72px 56px; }
+.og-hero h1 { margin: 10px 0 0; font-size: clamp(48px, 10vw, 96px); line-height: 0.9; font-weight: 800; font-stretch: 72%; }
+.og-hero .lede { max-width: 38ch; }
+.products { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 32px 0 0; padding: 0; list-style: none; }
+.products a { display: flex; gap: 16px; align-items: center; padding: 20px; border-radius: 16px; background: var(--surface); color: var(--ink); text-decoration: none; min-height: 44px; }
+.products a:hover { background: var(--surface2); color: var(--ink); }
+.products strong { display: block; font-size: 20px; }
+.products span { color: var(--ink2); font-size: 15px; }
+.products svg { flex: none; }
+@media (max-width: 760px) { .products { grid-template-columns: minmax(0, 1fr); } .og-hero .wrap { padding-block: 48px 40px; } }
 </style>
 </head>
 <body>
-<header class="site-header"><div class="wrap"><a class="brand" href="/"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="18.5" rx="9" ry="3.4" fill="var(--st3)"></ellipse><ellipse cx="12" cy="12.6" rx="6.4" ry="2.8" fill="var(--st2)"></ellipse><ellipse cx="12" cy="7.4" rx="4" ry="2.3" fill="var(--blaze)"></ellipse></svg><span>Cairn</span></a><nav class="site-nav" aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/health-data/">Health data</a></nav></div></header>
+<header class="site-header"><div class="wrap"><a class="og-mark" href="/">Oddgrain <small>LLC</small></a><nav class="site-nav" aria-label="Main"><a href="/cairn/">Cairn</a><a href="#contact">Contact</a></nav></div></header>
 <main>
-<section class="hero"><div class="wrap">
-  <div>
-    <p class="eyebrow">An iPhone app from Oddgrain LLC</p>
-    <h1>Cairn<span>Strength Coach</span></h1>
-    <p class="lede">A strength training log that plans your workouts and moves your weights up for you, one session at a time.</p>
-    <div class="actions">
-      <a class="btn btn-store" role="link" aria-disabled="true" title="Cairn isn't on the App Store yet">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"></rect><path d="M10.5 18.5h3"></path></svg>
-        <span><small>Coming soon</small>on the App Store</span>
-      </a>
-      <a class="btn btn-ghost" href="#support">Contact support</a>
-    </div>
-  </div>
-  <figure class="stack" style="margin:0">
-    <div class="stones" aria-hidden="true">
-      <span class="stone s1"></span><span class="stone s2"></span><span class="stone s3"></span>
-      <span class="stone s4"></span><span class="stone s5"></span><span class="stone s6"></span>
-    </div>
-    <figcaption>Every session adds a stone</figcaption>
-  </figure>
+<section class="og-hero"><div class="wrap">
+  <p class="eyebrow">Seattle, Washington</p>
+  <h1>Oddgrain LLC</h1>
+  <p class="lede">A small software company that makes apps.</p>
 </div></section>
 
-<section class="band" aria-labelledby="how"><div class="wrap">
-  <p class="eyebrow">How it works</p>
-  <h2 id="how">Open the app and today's workout is ready</h2>
-  <p class="intro">Every target is filled in. Hit it and one tap logs the set. Miss it and a quick edit records what you actually did. Cairn takes it from there.</p>
-  <ul class="features">
-    <li><h3>Logging that stays out of your way</h3><p>Sets, reps and weights are filled in before you start, so logging is faster than typing into a notes app between sets.</p></li>
-    <li><h3>Weights that progress on their own</h3><p>A short calibration finds your starting numbers. Weights go up when you've earned it, with planned lighter weeks to recover.</p></li>
-    <li><h3>A coach in your pocket</h3><p>Ask Cairn's AI coach about your training any time. It can suggest changes to your plan, and nothing changes until you approve it.</p></li>
-    <li><h3>A whole week, not just lifting days</h3><p>Barbell and kettlebell strength days, plus steady cardio, HIIT and active recovery, for people who want to be lean and strong.</p></li>
+<section class="band" aria-labelledby="apps"><div class="wrap">
+  <p class="eyebrow">What we make</p>
+  <h2 id="apps">Apps</h2>
+  <ul class="products">
+    <li><a href="/cairn/"><svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="18.5" rx="9" ry="3.4" fill="var(--st3)"></ellipse><ellipse cx="12" cy="12.6" rx="6.4" ry="2.8" fill="var(--st2)"></ellipse><ellipse cx="12" cy="7.4" rx="4" ry="2.3" fill="var(--blaze)"></ellipse></svg><div><strong>Cairn</strong><span>An iPhone strength training log with an AI coach. Coming soon on the App Store.</span></div></a></li>
   </ul>
 </div></section>
 
-<section class="band" aria-labelledby="plans"><div class="wrap">
-  <p class="eyebrow">Free and Premium</p>
-  <h2 id="plans">The training is free</h2>
-  <div class="plans">
-    <div class="plan">
-      <h3>Cairn</h3>
-      <p class="price">Free</p>
-      <ul>
-        <li>Your workout plan and logging</li>
-        <li>Automatic weight progression</li>
-        <li>A small monthly allowance of coach messages</li>
-      </ul>
-    </div>
-    <div class="plan plan-premium">
-      <h3>Cairn Premium</h3>
-      <p class="price">$9.99 a month or $99.99 a year (US)</p>
-      <ul>
-        <li>The full AI coach</li>
-        <li>Insights from Apple Health</li>
-        <li>Weekly training reviews</li>
-      </ul>
-    </div>
-  </div>
-  <p class="fine">Apple Health is optional, and nothing is shared with the coach without your permission. Cairn is a training tool and doesn't give medical advice. Check with a doctor before starting a new exercise program.</p>
-</div></section>
-
-<section class="band" aria-labelledby="data"><div class="wrap">
-  <p class="eyebrow">Your data</p>
-  <h2 id="data">Most of your training data stays on your iPhone</h2>
-  <p class="intro">Cairn never sells your data or uses it for advertising. These pages explain exactly what it collects and the choices you have.</p>
-  <ul class="policies">
-    <li><a class="wa" href="/health-data/"><em>Washington</em><strong>Consumer Health Data Privacy Policy</strong><span>How Cairn handles workout and Apple Health data, and your rights under Washington's My Health My Data Act.</span></a></li>
-    <li><a href="/privacy/"><strong>Privacy Policy</strong><span>What Cairn collects, why, who it's shared with, and how to delete it.</span></a></li>
-    <li><a href="/terms/"><strong>Terms of Use</strong><span>The agreement for using Cairn and Cairn Premium.</span></a></li>
-  </ul>
-</div></section>
-
-<section class="band" id="support" aria-labelledby="support-h"><div class="wrap">
-  <p class="eyebrow">Support</p>
-  <h2 id="support-h">Questions, feedback or a data request</h2>
+<section class="band" id="contact" aria-labelledby="contact-h"><div class="wrap">
+  <p class="eyebrow">Contact</p>
+  <h2 id="contact-h">Get in touch</h2>
   <div class="contact"><a href="mailto:support@oddgrainllc.com">support@oddgrainllc.com</a></div>
-  <p class="intro">Email us and we'll get back to you. For privacy requests we answer within 45 days.</p>
 </div></section>
 </main>
-<footer class="site-footer"><div class="wrap"><p>&copy; 2026 Oddgrain LLC &middot; Seattle, Washington</p><nav aria-label="Footer"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="/health-data/">Consumer Health Data Privacy Policy</a><a href="mailto:support@oddgrainllc.com">support@oddgrainllc.com</a></nav></div></footer>
+<footer class="site-footer"><div class="wrap"><p>&copy; 2026 Oddgrain LLC &middot; Seattle, Washington</p><nav aria-label="Footer"><a href="/cairn/">Cairn</a><a href="mailto:support@oddgrainllc.com">support@oddgrainllc.com</a></nav></div></footer>
 </body>
 </html>

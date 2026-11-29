@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Cairn Privacy Policy</title>
+<meta name="description" content="How Cairn collects, uses and shares your information.">
+<link rel="icon" href="/cairn/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<style>
+/* Layout: one narrow column of granite bands; the stone stack from the Cairn app is the only ornament. */
+:root {
+  --bg: #ECE9E2;
+  --surface: #F7F5F0;
+  --surface2: #E0DCD2;
+  --ink: #1B1C1A;
+  --ink2: #55574F;
+  --line: #CEC9BE;
+  --blaze: #EC6A3C;
+  --blaze-ink: #A83C14;
+  --on-blaze: #1B1C1A;
+  --st1: #C9C3B7;
+  --st2: #A39D91;
+  --st3: #7D786E;
+  --on-ink: #F7F5F0;
+  --mark: #F6D9C9;
+  --font-display: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121311; --surface: #1B1C19; --surface2: #272824; --ink: #EDEAE3; --ink2: #A6A397;
+    --line: #34352F; --blaze: #FF7A4A; --blaze-ink: #FF8E62; --on-blaze: #121311;
+    --st1: #3E3F3A; --st2: #5E5E56; --st3: #7E7D73; --on-ink: #121311; --mark: #4A2A1C;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121311; --surface: #1B1C19; --surface2: #272824; --ink: #EDEAE3; --ink2: #A6A397;
+  --line: #34352F; --blaze: #FF7A4A; --blaze-ink: #FF8E62; --on-blaze: #121311;
+  --st1: #3E3F3A; --st2: #5E5E56; --st3: #7E7D73; --on-ink: #121311; --mark: #4A2A1C;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.55;
+}
+img, svg { max-width: 100%; }
+a { color: var(--blaze-ink); text-underline-offset: 3px; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 3px solid var(--blaze); outline-offset: 3px; border-radius: 4px; }
+
+.wrap {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+.mono { font-family: var(--font-mono); }
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink2);
+  margin: 0;
+}
+
+/* Header */
+.site-header { border-bottom: 1px solid var(--line); }
+.site-header .wrap {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px 24px; padding-block: 14px;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px;
+  color: var(--ink); text-decoration: none; font-weight: 800; font-stretch: 80%;
+  font-size: 20px; letter-spacing: 0.01em;
+}
+.brand svg { flex: none; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.site-nav a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  color: var(--ink2); text-decoration: none; font-size: 15px; font-weight: 600;
+}
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--ink); }
+
+/* Hero */
+.hero .wrap {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px 48px;
+  align-items: end; padding-block: 64px 56px;
+}
+.hero h1 {
+  margin: 10px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(56px, 12vw, 120px);
+  line-height: 0.88;
+  font-weight: 800;
+  font-stretch: 72%;
+  letter-spacing: -0.01em;
+}
+.hero h1 span { display: block; color: var(--ink2); font-size: 0.42em; line-height: 1.1; font-weight: 700; font-stretch: 80%; margin-top: 8px; }
+.lede { margin: 24px 0 0; max-width: 34ch; font-size: clamp(19px, 2.4vw, 22px); line-height: 1.4; text-wrap: pretty; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 12px; min-height: 56px;
+  padding: 0 24px; border-radius: 28px; font-size: 16px; font-weight: 700; text-decoration: none;
+}
+.btn-store { background: var(--ink); color: var(--on-ink); cursor: default; }
+.btn-store small { display: block; font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.75; }
+.btn-store span { line-height: 1.15; }
+.btn-ghost { border: 1.5px solid var(--line); color: var(--ink); }
+.btn-ghost:hover { border-color: var(--ink); color: var(--ink); }
+
+.stack { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.stones { display: flex; flex-direction: column-reverse; align-items: center; gap: 5px; }
+.stone { display: block; }
+.s1 { width: 168px; height: 40px; background: var(--st3); border-radius: 50% 46% 52% 48% / 58% 55% 45% 42%; }
+.s2 { width: 146px; height: 36px; background: var(--st2); border-radius: 46% 54% 48% 52% / 52% 60% 40% 48%; }
+.s3 { width: 124px; height: 33px; background: var(--st1); border-radius: 52% 48% 55% 45% / 56% 50% 50% 44%; }
+.s4 { width: 102px; height: 30px; border: 2.5px dashed var(--blaze); border-radius: 50% 46% 52% 48% / 58% 55% 45% 42%; }
+.s5 { width: 80px; height: 27px; border: 1.5px solid var(--line); border-radius: 46% 54% 48% 52% / 52% 60% 40% 48%; }
+.s6 { width: 60px; height: 24px; border: 1.5px solid var(--line); border-radius: 52% 48% 55% 45% / 56% 50% 50% 44%; }
+.stack figcaption { font-family: var(--font-mono); font-size: 12px; color: var(--ink2); }
+
+/* Sections */
+.band { border-top: 1px solid var(--line); }
+.band > .wrap { padding-block: 56px; }
+.band h2 {
+  margin: 8px 0 0; font-family: var(--font-display); font-size: clamp(30px, 5vw, 44px);
+  line-height: 1; font-weight: 800; font-stretch: 75%; text-wrap: balance;
+}
+.band .intro { margin: 14px 0 0; max-width: 60ch; color: var(--ink2); }
+
+.features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; margin: 32px 0 0; padding: 0; list-style: none; }
+.features li { padding-block: 20px; border-top: 1px solid var(--line); }
+.features h3 { margin: 0; font-size: 19px; font-weight: 700; }
+.features p { margin: 6px 0 0; color: var(--ink2); }
+
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 32px; }
+.plan { background: var(--surface); border-radius: 20px; padding: 24px; }
+.plan h3 { margin: 0; font-size: 22px; font-weight: 800; font-stretch: 80%; }
+.plan .price { margin: 4px 0 0; font-family: var(--font-mono); font-size: 14px; color: var(--ink2); font-variant-numeric: tabular-nums; }
+.plan ul { margin: 16px 0 0; padding-left: 20px; }
+.plan li { margin-top: 6px; }
+.plan-premium { outline: 2px solid var(--blaze); outline-offset: -2px; }
+.fine { margin: 20px 0 0; font-size: 14px; color: var(--ink2); max-width: 70ch; }
+
+.policies { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 32px 0 0; padding: 0; list-style: none; }
+.policies a {
+  display: flex; flex-direction: column; gap: 6px; height: 100%; min-height: 44px;
+  padding: 20px; border-radius: 16px; background: var(--surface); color: var(--ink); text-decoration: none;
+}
+.policies a:hover { background: var(--surface2); color: var(--ink); }
+.policies strong { font-size: 18px; line-height: 1.25; }
+.policies span { color: var(--ink2); font-size: 15px; }
+.policies .wa { background: var(--ink); color: var(--on-ink); }
+.policies .wa span { color: var(--on-ink); opacity: 0.8; }
+.policies .wa:hover { background: var(--ink); color: var(--on-ink); box-shadow: 0 0 0 3px var(--blaze); }
+.policies em { font-style: normal; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blaze); }
+
+.contact { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-top: 16px; }
+.contact a { font-size: clamp(22px, 4vw, 30px); font-weight: 700; word-break: break-all; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--line); background: var(--surface); }
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-block: 28px; font-size: 14px; color: var(--ink2); }
+.site-footer p { margin: 0; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.site-footer a { color: var(--ink2); display: inline-flex; align-items: center; min-height: 32px; }
+.site-footer a:hover { color: var(--ink); }
+
+/* Legal pages */
+.legal .wrap { max-width: 760px; padding-block: 48px 64px; }
+.legal h1 { font-family: var(--font-display); font-size: clamp(36px, 7vw, 56px); line-height: 0.95; font-weight: 800; font-stretch: 75%; margin: 10px 0 24px; text-wrap: balance; }
+.legal h2 { font-size: 24px; font-weight: 800; font-stretch: 85%; margin: 44px 0 10px; padding-top: 20px; border-top: 1px solid var(--line); }
+.legal h3 { font-size: 19px; font-weight: 700; margin: 32px 0 8px; }
+.legal p, .legal li { max-width: 68ch; }
+.legal li { margin-top: 6px; }
+.legal mark.todo { background: var(--mark); color: var(--ink); padding: 0 4px; border-radius: 4px; font-family: var(--font-mono); font-size: 0.9em; }
+.table-scroll { overflow-x: auto; margin: 20px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.legal table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 15px; line-height: 1.45; }
+.legal th, .legal td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.legal tr:last-child td { border-bottom: 0; }
+.legal th { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink2); font-weight: 600; background: var(--surface2); }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; }
+
+@media (max-width: 760px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); padding-block: 40px 44px; }
+  .stack { order: -1; align-items: flex-start; }
+  .stones { align-items: flex-start; transform: scale(0.7); transform-origin: left bottom; margin-top: -40px; }
+  .features, .plans, .policies { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .s4 { animation: settle 2.4s ease-in-out infinite alternate; }
+  @keyframes settle { from { opacity: 0.55; } to { opacity: 1; } }
+}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap"><a class="brand" href="/cairn/"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="18.5" rx="9" ry="3.4" fill="var(--st3)"></ellipse><ellipse cx="12" cy="12.6" rx="6.4" ry="2.8" fill="var(--st2)"></ellipse><ellipse cx="12" cy="7.4" rx="4" ry="2.3" fill="var(--blaze)"></ellipse></svg><span>Cairn</span></a><nav class="site-nav" aria-label="Legal"><a href="/cairn/privacy/" aria-current="page">Privacy</a><a href="/cairn/terms/">Terms</a><a href="/cairn/health-data/">Health data</a></nav></div></header>
+<main class="legal"><div class="wrap">
+<a class="back" href="/cairn/">&larr; Cairn home</a>
+<p class="eyebrow">Cairn &middot; Oddgrain LLC</p>
+<h1>Cairn Privacy Policy</h1>
+<h2>1. Who we are</h2>
+<p>Cairn: Strength Coach (“Cairn”, “we”, “us”) is an iOS app published by <strong>Oddgrain LLC</strong>, <strong>Seattle, Washington</strong>. This policy explains what Cairn collects, why, who it is shared with, and the choices you have. It covers the Cairn iOS app and the Cairn coach service that the app talks to.</p>
+<p><strong>Effective date:</strong> November 29, 2026</p>
+<p><strong>Contact:</strong> support@oddgrainllc.com</p>
+<h2>2. Information we collect</h2>
+<p>Most of your training data stays on your iPhone. Cairn’s servers see your data only when you use the coach, and then only what each request needs.</p>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>What</th>
+<th>Examples</th>
+<th>Where it’s kept</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Account</td>
+<td>Sign in with Apple user ID; name and email if you choose to share them (Apple may give us a private relay address)</td>
+<td>On your device. Our servers keep your user ID, subscription details, tester status, and sign-up and last-seen times. Our servers don’t store your name or email.</td>
+<td>When you sign in</td>
+</tr>
+<tr class="even">
+<td>Training data</td>
+<td>Your program, exercises, sets, reps, weights, progression history, units and settings</td>
+<td>On your device, and in your own private iCloud storage if iCloud is on for Cairn. We can’t read your iCloud data.</td>
+<td>As you use the app</td>
+</tr>
+<tr class="odd">
+<td>Apple Health data (optional)</td>
+<td>Read: active and resting energy, dietary energy and protein, body weight, steps, workouts. Write: strength and HIIT workouts you log</td>
+<td>Read and written through Apple Health on your device</td>
+<td>Only after you grant Health access</td>
+</tr>
+<tr class="even">
+<td>Coach conversations (Premium)</td>
+<td>Your messages, progress photos you send for a check-in, the coach’s replies, and a training snapshot sent with each message</td>
+<td>On your device and in your private iCloud storage; passed through our servers to Anthropic, which deletes them within 30 days by default</td>
+<td>Only when you use the coach</td>
+</tr>
+<tr class="odd">
+<td>Subscription status</td>
+<td>Whether you have Cairn Premium and when it renews</td>
+<td>From Apple; our servers keep your subscription product and expiry date. We never see your payment card</td>
+<td>When you subscribe or restore</td>
+</tr>
+<tr class="even">
+<td>Coach usage count</td>
+<td>Number of coach messages per month</td>
+<td>Our servers</td>
+<td>Each coach message</td>
+</tr>
+<tr class="odd">
+<td>Diagnostics</td>
+<td>Crash reports, if you allow Apple to share them with developers</td>
+<td>Apple, then us</td>
+<td>Per your iPhone settings</td>
+</tr>
+</tbody>
+</table></div>
+<p>The training snapshot sent with a coach message holds your current program, about the last four weeks of sessions, recent weight changes, and, only if you give separate permission, a summary of your Apple Health data.</p>
+<h2>3. How we use it, and the AI coach</h2>
+<p>We use your information only to run Cairn for you:</p>
+<ul>
+<li>Build today’s workout and fill in your targets</li>
+<li>Raise or adjust your weights with Cairn’s progression rules, which run on your device</li>
+<li>Answer your coach messages and prepare weekly training reviews (Premium)</li>
+<li>Check your subscription and keep coach usage within its monthly limit</li>
+<li>Fix bugs and keep the service secure</li>
+</ul>
+<p>We don’t use your data for advertising, we don’t build marketing profiles, and we don’t sell it.</p>
+<p><strong>How the coach works.</strong> Cairn’s coach is powered by an AI model from Anthropic, PBC, a third-party AI provider. When you send the coach a message, the app sends your message, the training snapshot and any progress photo you attach to our server, which forwards them to Anthropic’s API to generate a reply. When the coach builds your free first plan, the app sends the goal, likes and limitations you type into the plan builder the same way. The coach can suggest changes to your plan, but nothing changes until you approve it.</p>
+<p>Before your first coach message, Cairn asks for your permission to send this data to Anthropic, and asks again, separately, before any Apple Health data is included. You can turn either off in Settings at any time.</p>
+<p>Anthropic processes this data under its commercial terms to provide the service to us. Under those terms it doesn’t use our customers’ data to train its models. By default it deletes coach requests within 30 days, unless it needs them longer to enforce its usage policy or the law requires it. See Anthropic’s privacy policy on its website.</p>
+<p>The coach gives general training guidance, not medical advice. AI replies can be wrong, so use your judgment and talk to a doctor about pain, injury or health conditions.</p>
+<h2>4. Apple Health data</h2>
+<p>Cairn reads from and writes to Apple Health only with your permission, which you control in the Health app or iPhone Settings.</p>
+<ul>
+<li>We use Health data only to show your activity alongside your training, to power Health insights, and, with your separate permission, to give the coach context.</li>
+<li>We never use Health data for advertising, marketing or data mining, and we never sell it or share it with data brokers or advertisers.</li>
+<li>We share Health data with a third party only to provide Cairn’s features to you, which means Anthropic for coach replies, and only with your explicit permission.</li>
+<li>If you turn off Health access, Cairn stops reading and writing Health data. Workouts already written to Health stay there until you delete them in the Health app.</li>
+</ul>
+<h2>5. Sharing, storage and security</h2>
+<p>We share your information only with the service providers that run Cairn, and only for that purpose:</p>
+<div class="table-scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Who</th>
+<th>Why</th>
+<th>What they get</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Anthropic, PBC</td>
+<td>Generates coach replies and weekly reviews</td>
+<td>Your coach messages, progress photos and the training snapshot, plus a Health summary only if you allow it</td>
+</tr>
+<tr class="even">
+<td>Amazon Web Services</td>
+<td>Hosts our server and usage database</td>
+<td>Coach requests in transit; your user ID, subscription details and usage counts</td>
+</tr>
+<tr class="odd">
+<td>Apple</td>
+<td>Sign in with Apple, subscriptions, Apple Health, crash reports</td>
+<td>What Apple’s own services need; see Apple’s privacy policy</td>
+</tr>
+</tbody>
+</table></div>
+<p>We may also disclose information if the law requires it, to protect someone’s safety, or as part of a sale or merger of Cairn, in which case this policy still applies to your data.</p>
+<p><strong>Where it’s stored.</strong> Health data stays on your device. Your training log, coach chats and progress photos stay on your device and, if iCloud is on for Cairn, in your private iCloud storage, which we can’t read. Our servers run in the United States.</p>
+<p><strong>How long we keep it.</strong> Data on your device stays until you delete it or delete the app. Our servers keep your account record (user ID, subscription details and usage counts) while your account is active. Our servers don’t keep coach conversations after a reply is sent.</p>
+<p><strong>Security.</strong> Data travels over encrypted connections, the AI provider’s key never ships in the app, and access to our servers is restricted. No system is perfectly secure, so we can’t guarantee absolute security.</p>
+<h2>6. Your choices and rights</h2>
+<ul>
+<li><strong>Apple Health:</strong> turn Cairn’s access on or off in the Health app or iPhone Settings.</li>
+<li><strong>Coach sharing:</strong> turn off sharing with the AI coach, or just the Health part, in Cairn’s Settings.</li>
+<li><strong>Delete your account:</strong> go to Settings, then Delete Account, in Cairn. This removes your data on our servers and revokes Cairn’s Sign in with Apple link. Deleting the app removes the data on your device. To remove Cairn’s data from iCloud, delete it in your iCloud settings.</li>
+<li><strong>Subscriptions:</strong> manage or cancel in your Apple ID settings. Deleting your account doesn’t cancel an Apple subscription.</li>
+<li><strong>Access, correction or deletion requests:</strong> email us at <strong>support@oddgrainllc.com</strong>. We’ll answer within 45 days. Depending on where you live, including California, Washington and the EU or UK, you may have more rights, such as knowing what we hold, getting a copy, or appealing a decision. We won’t treat you differently for using them.</li>
+</ul>
+<h3>Washington consumer health data</h3>
+<p>Washington’s My Health My Data Act treats fitness data such as workouts, steps and body weight as consumer health data. Our <a href="/cairn/health-data/">Consumer Health Data Privacy Policy</a> explains how Cairn handles that data and how to use your rights under that law.</p>
+<h3>Children</h3>
+<p>Cairn isn’t meant for anyone under <strong>16</strong>, and we don’t knowingly collect data from children. If you think a child has used Cairn, contact us and we’ll delete their data.</p>
+<h3>Changes to this policy</h3>
+<p>If we make a material change, we’ll tell you in the app before it takes effect and update the effective date above.</p>
+<h3>Contact</h3>
+<p><strong>Oddgrain LLC</strong>, <strong>125 East Lynn Street, 104, Seattle, WA 98102</strong>, <strong>support@oddgrainllc.com</strong></p>
+</div></main>
+<footer class="site-footer"><div class="wrap"><p>&copy; 2026 <a href="/">Oddgrain LLC</a> &middot; Seattle, Washington</p><nav aria-label="Footer"><a href="/cairn/privacy/">Privacy Policy</a><a href="/cairn/terms/">Terms of Use</a><a href="/cairn/health-data/">Consumer Health Data Privacy Policy</a><a href="mailto:support@oddgrainllc.com">support@oddgrainllc.com</a></nav></div></footer>
+</body>
+</html>
